@@ -1,5 +1,407 @@
-📁 our-love-story
-│
-├── 📄 index.html
-├── 📄 style.css
-├── 📄 script.js
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nada & Achraf 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating hearts -->
+    <div class="hearts"></div>
+
+    <!-- MUSIC -->
+    <audio id="music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- MUSIC BUTTON -->
+    <button class="music-button" onclick="toggleMusic()">
+        🎵
+    </button>
+
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">💗 Nada & Achraf</div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#story">Our Story</a>
+            <a href="#memories">Memories</a>
+            <a href="#letter">Letter</a>
+            <a href="#reasons">Reasons</a>
+            <a href="#surprise">Surprise</a>
+        </div>
+    </nav>
+
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+
+        <div class="flower flower1">🌸</div>
+        <div class="flower flower2">🌷</div>
+        <div class="flower flower3">🌸</div>
+
+        <div class="hero-content">
+
+            <p class="small-title">A little website made with love 💕</p>
+
+            <h1>
+                Welcome to<br>
+                <span>Our Little World</span> 💗
+            </h1>
+
+            <p class="subtitle">
+                Nada ♡ Achraf
+            </p>
+
+            <p class="hero-text">
+                This little corner of the internet is just for us.
+                <br>
+                A place for our memories, our laughs,
+                our love and everything in between.
+            </p>
+
+            <button class="love-button" onclick="showLove()">
+                I LOVE YOU MORE 💗
+            </button>
+
+        </div>
+
+        <div class="teddy">
+            🧸
+        </div>
+
+    </section>
+
+
+    <!-- COUNTDOWN -->
+    <section class="section">
+
+        <h2>💗 Together Since 💗</h2>
+
+        <p class="section-subtitle">
+            January 21, 2026
+        </p>
+
+        <div class="counter">
+
+            <div class="time-box">
+                <span id="days">0</span>
+                <small>Days</small>
+            </div>
+
+            <div class="time-box">
+                <span id="hours">0</span>
+                <small>Hours</small>
+            </div>
+
+            <div class="time-box">
+                <span id="minutes">0</span>
+                <small>Minutes</small>
+            </div>
+
+            <div class="time-box">
+                <span id="seconds">0</span>
+                <small>Seconds</small>
+            </div>
+
+        </div>
+
+        <p class="forever">
+            And hopefully... forever and ever. 💕
+        </p>
+
+    </section>
+
+
+    <!-- OUR STORY -->
+    <section id="story" class="section story">
+
+        <h2>🌸 Our Story 🌸</h2>
+
+        <p class="section-subtitle">
+            The beginning of something beautiful
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-heart">💗</div>
+
+                <div>
+                    <h3>January 21, 2026</h3>
+                    <p>
+                        The day our little love story officially began.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-heart">🌷</div>
+
+                <div>
+                    <h3>Our Little Moments</h3>
+                    <p>
+                        Every conversation, every laugh,
+                        every silly moment became a memory.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-heart">💞</div>
+
+                <div>
+                    <h3>Today</h3>
+                    <p>
+                        Still choosing each other.
+                        Still making memories.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-heart">💍</div>
+
+                <div>
+                    <h3>Our Future</h3>
+                    <p>
+                        More adventures, more memories,
+                        more love... hopefully forever.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMORIES -->
+    <section id="memories" class="section">
+
+        <h2>📸 Our Memories 📸</h2>
+
+        <p class="section-subtitle">
+            Little moments that mean everything
+        </p>
+
+        <div class="gallery">
+
+            <div class="photo-card">
+                <img src="images/photo1.jpg" alt="Our memory">
+                <p>Our favorite memory 💗</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="images/photo2.jpg" alt="Our memory">
+                <p>Just us 🌸</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="images/photo3.jpg" alt="Our memory">
+                <p>My favorite person 🧸</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="images/photo4.jpg" alt="Our memory">
+                <p>Another beautiful memory 💕</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOVE LETTER -->
+    <section id="letter" class="section letter-section">
+
+        <h2>💌 A Letter For You 💌</h2>
+
+        <div class="envelope-container">
+
+            <div class="envelope" onclick="openLetter()">
+
+                <div class="envelope-top"></div>
+
+                <div class="envelope-heart">
+                    💗
+                </div>
+
+                <p>Click me</p>
+
+            </div>
+
+        </div>
+
+        <div id="letter-content" class="letter-content">
+
+            <h3>To my Mommy, Achraf 💗</h3>
+
+            <p>
+                My love,
+            </p>
+
+            <p>
+                I don't even know how to put everything I feel
+                into words, but there is one thing I know for sure...
+            </p>
+
+            <p class="big-love">
+                I LOVE YOU SO MUCH ❤️
+            </p>
+
+            <p>
+                Thank you for being part of my life,
+                for all the little moments,
+                the laughs, the conversations,
+                and everything that makes us "us".
+            </p>
+
+            <p>
+                You are someone very special to me,
+                and I hope we continue creating beautiful
+                memories together.
+            </p>
+
+            <p>
+                Forever yours,
+                <br>
+                <strong>Nada 💗</strong>
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- REASONS -->
+    <section id="reasons" class="section">
+
+        <h2>💗 Reasons I Love You 💗</h2>
+
+        <p class="section-subtitle">
+            Click the heart...
+        </p>
+
+        <div class="reason-box">
+
+            <div id="reason">
+                Click the button to discover one 💕
+            </div>
+
+            <button onclick="newReason()" class="love-button">
+                Another reason 💗
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MESSAGE -->
+    <section class="message-section">
+
+        <div class="message-card">
+
+            <span>🌸</span>
+
+            <h2>For My Good Boy 💗</h2>
+
+            <p>
+                Just a little reminder...
+            </p>
+
+            <h3>
+                I LOVE YOU SO MUCH
+            </h3>
+
+            <p>
+                More than this tiny website could ever explain. 🥹❤️
+            </p>
+
+            <span>🌷</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- SURPRISE -->
+    <section id="surprise" class="section surprise">
+
+        <h2>🎁 I Have A Surprise For You 🎁</h2>
+
+        <p>
+            Mommy... are you ready? 👀
+        </p>
+
+        <button class="gift-button" onclick="openSurprise()">
+            🎁 Open Your Surprise
+        </button>
+
+        <div id="surprise-message">
+
+            <div class="big-heart">
+                💗
+            </div>
+
+            <h2>
+                I LOVE YOU ACHRAF ❤️
+            </h2>
+
+            <p>
+                You are my favorite person.
+                <br>
+                My favorite notification.
+                <br>
+                My favorite conversation.
+                <br>
+                My favorite everything. 🥹
+            </p>
+
+            <p class="forever">
+                Love, Nada 🌸
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            Made with all my love 💗
+        </p>
+
+        <p>
+            Nada ♡ Achraf
+        </p>
+
+        <p>
+            21 • 01 • 2026 🌸
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
